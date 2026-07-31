@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+.env.*
+*.pem
+.gh_pat
+
+# Local database / data
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
